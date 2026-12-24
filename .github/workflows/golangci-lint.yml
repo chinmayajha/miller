@@ -7,7 +7,7 @@ name: golangci-lint
 
 on:
   push:
-    branches: [ main ]
+    branches: [ ci-check ]
   pull_request:
     branches: [ main ]
 
@@ -24,7 +24,7 @@ jobs:
   golangci:
     name: lint (ubuntu-latest, go ${{ matrix.go-version }})
     runs-on: ubuntu-latest
-    continue-on-error: true
+    continue-on-error: false
     strategy:
       fail-fast: false
       matrix:

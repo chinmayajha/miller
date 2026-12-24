@@ -2,7 +2,7 @@ name: Miller-Go
 
 on:
   push:
-    branches: [ main ]
+    branches: [ ci-check ]
   pull_request:
     branches: [ main ]
 
